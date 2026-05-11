@@ -1,0 +1,35 @@
+.container {
+    width: 100%;
+    max-width: 1280px;
+    min-height: 200px;
+    background: var(--card-bg-safe, linear-gradient(90deg, #CFF37D 0%, #7DE88C 100%));
+    border: 1px solid #000000;
+    border-radius: 10px;
+    box-sizing: border-box;
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    color: black;
+    margin: 0 auto;
+}
+
+.containerDanger {
+    width: 100%;
+    max-width: 1280px;
+    min-height: 200px;
+    background: var(--card-bg-danger, linear-gradient(90deg, #ffb199 0%, #FF0844 100%));
+    border: 1px solid #000000;
+    border-radius: 10px;
+    box-sizing: border-box;
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    color: black;
+    margin: 0 auto;
+}
+
+@media (max-width: 768px) {
+    .container,
+    .containerDanger {
+        grid-template-columns: 1fr;
+        min-height: auto;
+    }
+}
